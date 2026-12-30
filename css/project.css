@@ -1,0 +1,65 @@
+/* =========================================================
+   project.css — 프로젝트 상세페이지 공통 디자인
+   (색 · 글꼴 · 상단 메뉴는 base.css)
+   ========================================================= */
+
+/* 제목 영역 */
+.detail-hero{padding:58px 0 48px;background:#f7f8fa;border-bottom:1px solid var(--line)}
+.detail-kicker{font-size:10px;font-weight:750;letter-spacing:.2em;color:var(--accent)}
+.detail-meta{display:flex;flex-wrap:wrap;gap:14px;margin-top:13px;color:var(--soft);font-size:10px;line-height:1.5;letter-spacing:.13em;font-weight:750}
+.detail-meta span{font-weight:650}
+.detail-hero h1{font-size:24px;letter-spacing:-.03em;line-height:1.25;font-weight:600;margin:18px 0 9px}
+.detail-hero p{max-width:690px;color:var(--muted);font-size:14px;margin:0}
+
+/* 전체 배치 */
+.detail-layout{display:grid;grid-template-columns:210px minmax(0,1fr);gap:48px;padding:45px 0 76px}
+.detail-layout>*,.detail-grid>*{min-width:0}
+
+/* 왼쪽 목차 */
+.detail-toc{position:sticky;top:96px;align-self:start;border-top:1px solid var(--line);padding-top:17px}
+.detail-toc strong{display:block;font-size:10px;letter-spacing:.16em;margin-bottom:12px}
+.detail-toc a{display:block;padding:7px 0;font-size:11px;color:var(--muted)}
+.detail-toc a.sub{padding-left:12px}
+.detail-toc a:hover{color:var(--accent)}
+
+/* 본문 글 */
+.detail-content section{padding:0 0 29px;margin-bottom:29px;border-bottom:1px solid var(--line)}
+.detail-content .section-label{color:var(--soft)}
+.detail-content .section-label{margin-bottom:10px}
+.detail-content h2{font-size:18px;letter-spacing:-.03em;font-weight:600;margin:0 0 14px}
+.detail-content h3{font-size:14px;font-weight:650;margin:22px 0 8px}
+.detail-content p,.detail-content li{font-size:13px;line-height:1.7;color:#626b78}
+.detail-content p{margin:0 0 6px}
+.detail-content p.cap{font-weight:650;color:var(--ink);margin-top:14px}
+.detail-content ul{padding-left:18px;margin:10px 0}
+.detail-content li{padding:3px 0}
+.detail-content code{font-family:inherit;background:#f3f5f8;border:0;padding:1px 4px;border-radius:3px;overflow-wrap:anywhere}
+
+/* 카드 */
+.detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:17px}
+.detail-item{border:1px solid var(--line);padding:12px}
+.detail-item b{display:block;font-size:12px;margin-bottom:5px}
+.detail-item span{font-size:11px;color:var(--muted)}
+
+/* 흐름도 */
+.detail-flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 17px}
+.detail-flow span{font-size:11px;padding:6px 9px;border:1px solid var(--line);background:#fff}
+.detail-flow i{font-style:normal;color:var(--soft);font-size:11px}
+.detail-flow span.mine{border-color:#7f93b3;background:#f3f6fa;color:var(--ink);font-weight:600}
+
+/* 링크 */
+.detail-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:13px}
+.detail-links a{font-size:12px;color:var(--accent);font-weight:700}
+
+/* 하단 (footer) */
+.detail-footer{padding:25px 0;border-top:1px solid var(--line);font-size:10px;color:var(--soft)}
+
+/* 모바일 */
+@media(max-width:700px){
+ .detail-layout{grid-template-columns:1fr;gap:28px;padding-top:35px}
+ .detail-toc{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 15px}
+ .detail-toc strong{grid-column:1/-1}
+ .detail-toc a.sub{padding-left:0}
+ .detail-grid{grid-template-columns:1fr}
+ .detail-hero{padding:48px 0}
+}

@@ -1,0 +1,49 @@
+/* =========================================================
+   home.css — 홈(index.html) 전용 디자인
+   (색 · 글꼴 · 상단 메뉴 · 버튼은 base.css)
+   ========================================================= */
+
+/* 공통 */
+.btn{padding:7px 13px}
+footer{border-top:0}
+.section{padding:70px 0;border-bottom:1px solid var(--line)}
+.section-label{margin-bottom:20px}
+.section-title{font-size:clamp(25px,3vw,34px);font-weight:600;letter-spacing:-.055em;line-height:1.35;margin:0}
+
+/* 첫 화면 */
+.hero{min-height:390px;display:flex;align-items:center;border-bottom:1px solid var(--line)}
+.hero-inner{padding:82px 0 78px}
+.hero .actions{display:flex;gap:10px;margin-top:26px}
+.hero-project-btn{padding:7px 15px;font-size:11px;border-radius:999px}
+
+/* 소개 */
+.about-copy{margin:0;color:var(--soft);font-size:10px;line-height:1.6;letter-spacing:.14em;font-weight:750}
+
+/* 프로젝트 목록 */
+.project-list{border-top:1px solid var(--line)}
+.project-item{display:grid;grid-template-columns:150px minmax(0,1fr);gap:34px;padding:27px 0;border-bottom:1px solid var(--line)}
+.project-date{font-size:11px;line-height:1.6;color:var(--soft);letter-spacing:.02em}
+.project-meta{display:flex;flex-wrap:wrap;gap:14px;margin-top:13px;color:var(--soft);font-size:10px;line-height:1.5;letter-spacing:.13em;font-weight:400}
+.project-main h3{font-size:11px;line-height:1.6;letter-spacing:.14em;margin:0 0 5px;font-weight:750;color:var(--soft)}
+.project-subtitle{font-size:13px;line-height:1.65;color:var(--muted);margin:0}
+.project-points{margin:0;padding-left:17px;color:#5e6672;font-size:13px}
+.project-points li{padding:3px 0}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:15px}
+.tag{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 10px;color:var(--muted);font-size:11px;line-height:1.5;white-space:nowrap;text-transform:lowercase}
+.project-placeholder{margin-top:10px;color:var(--soft);font-size:14px;letter-spacing:.22em;line-height:1}
+.project-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:17px}
+.text-link{font-size:11px;font-weight:700;color:var(--accent)}
+.text-link:hover{color:var(--accent)}
+
+/* 기술 스택 */
+.tech-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 50px;border-top:1px solid var(--line)}
+.tech-group{padding:17px 0;border-bottom:1px solid var(--line)}
+.tech-group h3{font-size:10px;letter-spacing:.12em;color:var(--muted);margin:0 0 6px}
+.tech-group p{font-size:12px;line-height:1.6;margin:0;color:var(--ink)}
+
+/* 모바일 */
+@media(max-width:680px){
+ .hero{min-height:300px}.hero-inner{padding:65px 0}.section{padding:65px 0}
+ .project-item{grid-template-columns:1fr;gap:7px;padding:23px 0}
+ .tech-groups{grid-template-columns:1fr}.project-main h3{font-size:11px}
+}
